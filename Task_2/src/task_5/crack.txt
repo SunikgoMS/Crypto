@@ -1,0 +1,4 @@
+S21{th1s_n0nc3_is_n0n_s3ns3_ch4_ch4_ch4}
+
+9; random.seed(int(time.time()))
+12; nonce = struct.pack("<Q", random.randint(1, 2**64 - 1))
